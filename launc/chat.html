@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Launcher</title>
+<link rel="stylesheet" href="root.css">
+<link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <nav class="nav-block">
+        <a href="test.html">Главная</a>
+        <a href="lib.html">Библиотека</a>
+        <a href="chat.html" class="active">Общение</a>
+    </nav>
+
+    <div class="right-block">
+
+        <div class="language-wrapper">
+
+            <button class="language" id="languageButton">
+                ENG <span>▼</span>
+            </button>
+
+            <div class="language-menu" id="languageMenu">
+
+                <button class="language-option selected" data-lang="en">
+                    English <span>✓</span>
+                </button>
+
+                <button class="language-option" data-lang="ru">
+                    Русский <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="profile">
+            <img src="https://i.pravatar.cc/150?img=12"
+                 alt="Аватар профиля">
+            <span>Профиль</span>
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="communication-page">
+
+    <!-- ЛЕВАЯ ПАНЕЛЬ -->
+    <aside class="chat-servers">
+
+        <div class="chat-brand">
+            <h2>Общение</h2>
+        </div>
+
+        <button class="chat-section-button active"
+                data-section="builds">
+            <span>🌲</span>
+            <span>Чаты сборок</span>
+        </button>
+
+        <button class="chat-section-button"
+                data-section="friends">
+            <span>👥</span>
+            <span>Игроки</span>
+        </button>
+
+        <div class="chat-sidebar-divider"></div>
+
+        <div class="chat-sidebar-label" id="chatSidebarLabel">
+            МОИ СБОРКИ
+        </div>
+
+        <div class="chat-list" id="chatList"></div>
+
+        <div class="chat-user-profile">
+            <div class="chat-my-avatar">Y</div>
+
+            <div class="chat-my-info">
+                <strong>Player123</strong>
+                <span>В сети</span>
+            </div>
+
+            <button class="chat-settings">⚙</button>
+        </div>
+
+    </aside>
+
+
+    <!-- СПИСОК ДИАЛОГОВ -->
+    <aside class="chat-conversations">
+
+        <div class="conversations-header">
+            <h3 id="conversationTitle">Сборки</h3>
+            <button class="chat-add-button" id="chatAddButton">+</button>
+        </div>
+
+        <div class="conversation-search">
+            <input type="text"
+                   id="conversationSearch"
+                   placeholder="Поиск...">
+        </div>
+
+        <div class="conversation-list" id="conversationList"></div>
+
+    </aside>
+
+
+    <!-- ОКНО ЧАТА -->
+    <section class="chat-main">
+
+        <div class="chat-header">
+
+            <div class="chat-header-info">
+                <div class="chat-header-avatar" id="activeAvatar">
+                    🌲
+                </div>
+
+                <div>
+                    <h3 id="activeChatName">Лесное королевство</h3>
+                    <span id="activeChatDescription">
+                        Общий чат сборки
+                    </span>
+                </div>
+            </div>
+
+            <div class="chat-header-actions">
+                <button title="Поиск">⌕</button>
+                <button title="Информация">ⓘ</button>
+            </div>
+
+        </div>
+
+
+        <!-- СООБЩЕНИЯ -->
+        <div class="messages-area" id="messagesArea">
+
+            <div class="chat-welcome">
+                <div class="chat-welcome-icon">🌲</div>
+                <h2>Добро пожаловать!</h2>
+                <p>Это начало истории вашего общения.</p>
+            </div>
+
+        </div>
+
+
+        <!-- ВВОД СООБЩЕНИЯ -->
+        <div class="message-input-wrapper" id="messageInputWrapper">
+
+            <button class="message-attach" title="Прикрепить">
+                +
+            </button>
+
+            <textarea
+                id="messageInput"
+                placeholder="Написать сообщение..."
+                rows="1"
+            ></textarea>
+
+            <button class="message-send" id="messageSend">
+                ➤
+            </button>
+
+        </div>
+
+        <div class="chat-locked" id="chatLocked">
+            <span>🔒</span>
+            Отправка сообщений недоступна
+        </div>
+
+    </section>
+
+</main>
+
+    <div class="stream-window-footer"></div>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="chat.js">
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Launcher</title>
+<link rel="stylesheet" href="root.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <nav class="nav-block">
+        <a href="test.html" class="active">Главная</a>
+        <a href="lib.html">Библиотека</a>
+        <a href="chat.html">Общение</a>
+    </nav>
+
+    <div class="right-block">
+
+        <div class="language-wrapper">
+
+            <button class="language" id="languageButton">
+                ENG <span>▼</span>
+            </button>
+
+            <div class="language-menu" id="languageMenu">
+
+                <button class="language-option selected" data-lang="en">
+                    English <span>✓</span>
+                </button>
+
+                <button class="language-option" data-lang="ru">
+                    Русский <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="profile">
+            <img src="https://i.pravatar.cc/150?img=12"
+                 alt="Аватар профиля">
+            <span>Профиль</span>
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+    <section class="welcome">
+        <h1>Добро пожаловать!</h1>
+        <p>Выбери свой мир и отправляйся в приключение.</p>
+    </section>
+
+
+    <!-- FEATURED BUILD -->
+
+    <section class="featured" id="featured">
+
+        <div class="featured-content">
+
+            <div class="build-information">
+
+                <div class="build-author">
+                    СБОРКА ОТ <strong id="buildAuthor">NotchLive</strong>
+                </div>
+
+                <h2 class="build-name" id="buildName">
+                    Dream SMP
+                </h2>
+
+                <p class="build-description" id="buildDescription">
+                    Огромный мир приключений, строительства и
+                    выживания вместе с другими игроками.
+                </p>
+
+                <div class="build-tags">
+                    <span class="build-tag" id="buildVersion">
+                        Minecraft 1.21.4
+                    </span>
+
+                    <span class="build-tag" id="buildCore">
+                        Fabric
+                    </span>
+
+                    <span class="build-tag" id="buildType">
+                        Survival
+                    </span>
+                </div>
+
+                <div class="server-status">
+                    <div class="server-status-dot"></div>
+                    <span id="serverStatus">
+                        Сервер доступен
+                    </span>
+                </div>
+
+                <div class="build-actions">
+
+                    <button class="main-action green"
+                            id="mainAction">
+                        ▶ ИГРАТЬ
+                    </button>
+
+                    <div id="actionExtra"></div>
+
+                    <div class="action-description" id="actionDescription">
+                        Доступ активен до 26.12.2026
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLLAGE -->
+
+            <div class="build-gallery">
+
+                <div class="gallery-image">
+                    <img id="gallery1"
+                         src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900"
+                         alt="Сборка">
+                    <span class="gallery-label">Главный вид</span>
+                </div>
+
+                <div class="gallery-image">
+                    <img id="gallery2"
+                         src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600"
+                         alt="Сборка">
+                </div>
+
+                <div class="gallery-image">
+                    <img id="gallery3"
+                         src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600"
+                         alt="Сборка">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="build-stats">
+
+            <div class="stat">
+                <div class="stat-value" id="timeBuild">
+                    24 ч.
+                </div>
+                <div class="stat-label">
+                    В этой сборке
+                </div>
+            </div>
+
+            <div class="stat">
+                <div class="stat-value" id="timeTotal">
+                    156 ч.
+                </div>
+                <div class="stat-label">
+                    Всего в игре
+                </div>
+            </div>
+
+            <div class="stat">
+                <div class="stat-value" id="lastPlayed">
+                    Вчера
+                </div>
+                <div class="stat-label">
+                    Последний запуск
+                </div>
+            </div>
+
+            <div class="stat">
+                <div class="stat-value" id="modsCount">
+                    47
+                </div>
+                <div class="stat-label">
+                    Установлено модов
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FRIENDS -->
+
+    <section class="friends-section">
+
+        <div class="section-heading">
+            <h2>Друзья играли в эту сборку</h2>
+            <a href="#">Все друзья →</a>
+        </div>
+
+        <div class="friends-list" id="friendsList"></div>
+
+    </section>
+
+
+    <!-- MODS -->
+
+    <section class="mods-section">
+
+        <div class="mods-panel">
+
+            <div class="mods-info">
+
+                <div class="mods-icon">▦</div>
+
+                <div>
+                    <h3>Модификации сборки</h3>
+                    <p>Просмотр установленных модов и их версий</p>
+                </div>
+
+            </div>
+
+            <button class="mods-button" id="modsButton">
+                ОТКРЫТЬ МОДЫ →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUILDS SLIDER -->
+
+    <section class="builds-section">
+
+        <div class="section-heading">
+
+            <h2>Другие сборки сообщества</h2>
+
+            <div class="slider-controls">
+
+                <button class="slider-control"
+                        id="sliderPrev">‹</button>
+
+                <button class="slider-control"
+                        id="sliderNext">›</button>
+
+            </div>
+
+        </div>
+
+        <div class="builds-slider" id="buildsSlider"></div>
+
+    </section>
+
+
+    <!-- NEWS -->
+
+    <section class="news-section">
+
+        <div class="section-heading">
+            <h2>Новости и события</h2>
+            <a href="#">Все новости →</a>
+        </div>
+
+        <div class="news-grid">
+
+            <article class="news-card">
+
+                <div class="news-image">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700"
+                         alt="Обновление">
+                </div>
+
+                <div class="news-content">
+                    <div class="news-type">Новости платформы</div>
+                    <h3 class="news-title">
+                        Обновление лаунчера
+                    </h3>
+                    <p class="news-description">
+                        Новые возможности, улучшения и исправления.
+                    </p>
+                    <div class="news-date">26 ноября 2026</div>
+                </div>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <div class="news-image">
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700"
+                         alt="Событие">
+                </div>
+
+                <div class="news-content">
+                    <div class="news-type">Событие сервера</div>
+                    <h3 class="news-title">
+                        Новый сезон Dream SMP
+                    </h3>
+                    <p class="news-description">
+                        Приготовься к новым приключениям!
+                    </p>
+                    <div class="news-date">25 ноября 2026</div>
+                </div>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <div class="news-image">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=700"
+                         alt="Реклама">
+                </div>
+
+                <div class="news-content">
+                    <div class="news-type">Реклама</div>
+                    <h3 class="news-title">
+                        Новая сборка CyberCraft
+                    </h3>
+                    <p class="news-description">
+                        Исследуй совершенно новый игровой мир.
+                    </p>
+                    <div class="news-date">24 ноября 2026</div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+    <div class="loader"></div>
+    <span>Загрузка следующего контента...</span>
+</footer>
+
+
+<!-- ================= STREAM NOTIFICATION ================= -->
+
+<div class="stream-notification" id="streamNotification">
+
+    <div class="stream-window-header">
+
+        <span class="stream-window-title" id="streamWindowTitle">
+            NotchLive — стримит Minecraft
+        </span>
+
+        <button class="stream-close"
+                id="streamClose"
+                aria-label="Закрыть">×</button>
+
+    </div>
+
+    <a href="#"
+       class="stream-window-body"
+       id="streamLink"
+       style="display:block;text-decoration:none;">
+
+        <div class="stream-content">
+
+            <div class="stream-image">
+                PREVIEW
+            </div>
+
+            <div class="stream-info">
+
+                <div class="stream-top">
+
+                    <div class="stream-title" id="streamTitle">
+                        Строим огромный замок вместе!
+                    </div>
+
+                    <div class="stream-timer" id="streamTimer">
+                        00:00:00
+                    </div>
+
+                </div>
+
+                <div class="stream-category" id="streamCategory">
+                    Minecraft
+                </div>
+
+                <div class="stream-bottom">
+
+                    <div class="streamer-name" id="streamerName">
+                        NotchLive
+                    </div>
+
+                    <div class="live-status">
+                        <div class="live-dot"></div>
+                        <span class="live-text">LIVE</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </a>
+
+    <div class="stream-window-footer"></div>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="test.js">
+
+</script>
+
+</body>
+</html>
